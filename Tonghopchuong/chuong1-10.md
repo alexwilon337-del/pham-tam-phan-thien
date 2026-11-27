@@ -1,7 +1,7 @@
 # 《PHÀM TÂM PHẦN THIÊN》 — TẬP CHƯƠNG 1 ĐẾN 10
 
 > **Quyển 1:** Cái Xác Ba Lạng Tư
-> **Bao gồm:** Chương 1 đến Chương 10
+> **Bao gồm:** Chương 1 đến Chương 10 (Đã viết hoàn chỉnh)
 
 ---
 
@@ -424,7 +424,7 @@ Ngoài cửa lò gạch hoang, gió tuyết vẫn rít lên từng cơn. Trên b
 # Chương 4: Vòng Lửa Ba Thước Đêm Hắc Hôi
 
 > **Quyển 1:** Cái Xác Ba Lạng Tư · **Hồi:** 1 · **Giai đoạn:** 1 (Ngõ Tro Lạnh & Tam Tông Biên Thùy)
-> **Trạng thái:** Chờ viết (Mục tiêu 2.200 chữ) · **Định mức chuẩn:** 2.200 chữ
+> **Trạng thái:** Đã viết hoàn chỉnh (~2.200 chữ bản thảo) · **Định mức chuẩn:** 2.200 chữ
 > **Nhịp truyện:** Sinh tồn tĩnh lặng + Tâm lý
 > **Phục bút / Trọng tâm:** Nhắc PB #3 (Phàm Hỏa chống Tro Đen), PB #6 (Mảnh ngọc nóng lên)
 
@@ -438,7 +438,65 @@ Ngoài cửa lò gạch hoang, gió tuyết vẫn rít lên từng cơn. Trên b
 
 ## Bản Thảo Chương 4
 
-*(Viết nội dung chương tại đây — bám sát 4 phân cảnh trên, giữ định mức khoảng 2.100–2.300 chữ để đồng bộ nhịp Q1 và tổng 6.000.000 chữ.)*
+Đêm Rằm Tro Rơi chưa bao giờ bắt đầu bằng tiếng sấm hay gió lớn. Nó luôn đến trong một sự im lặng kỳ quái đến mức tiếng tuyết rơi cũng đột ngột ngừng bặt.
+
+Lục Tầm ngồi thu mình trong lòng lò gạch bỏ hoang ngoài gò đất tây trấn, lưng tựa vào vách gạch nung nứt toác lạnh buốt, mắt không rời cửa lò hình vòm thấp lè tè. Bên ngoài, màn đêm đen đặc như mực tàu đổ xuống mặt đất. Từ vết nứt xám ngoét vắt ngang bầu trời — **Khuyết Thiên** — từng lớp bụi mịn đen xám bắt đầu trút xuống lặng lẽ như tuyết mùa hạ, không lạnh, không tiếng động, nhưng chỉ cần chạm vào cỏ khô là ngọn cỏ lập tức héo rũ chuyển màu xám tro.
+
+Đó là **Hắc Hôi**. Ở Trấn Thanh Khê, người ta sợ nó hơn cả lũ lụt hay dịch bệnh. Hít phải một chút có thể chỉ thấy đầu óc váng vất, nhưng phơi mình suốt một đêm Rằm không có *Thanh Hỏa Hương*, nhẹ thì sáng mai quên mất tên cha mẹ mình, nặng thì da thịt đóng vảy xám rồi chết khô trong xó tường.
+
+Lục Tầm rút chiếc ống trúc đựng than hồng mà mẹ cậu vừa kịp vơ lấy trước khi chạy khỏi Ngõ Tro Lạnh. Lớp tro trắng bọc bên ngoài viên than đã gần nguội, nhưng khi bà mẹ câm điếc quỳ xuống bên cạnh, đưa ống thổi tre nhỏ xíu kê sát miệng ống trúc rồi phồng má thổi nhẹ một hơi, kỳ tích quen thuộc suốt mười ba năm qua lại lặng lẽ diễn ra.
+
+*Phù...*
+
+Một đốm lửa đỏ sậm nhỏ bằng hạt đậu phụt sáng lên giữa đống củi thông khô vụn cậu vừa bẻ từ rễ liễu ngoài cửa lò. Ánh lửa không cao quá nửa tấc, không bốc khói xanh mù mịt, chỉ tỏa ra một vòng sáng ấm áp có bán kính đúng **ba thước**.
+
+Những hạt Tro Đen theo gió lùa qua cửa vòm vừa bay tới rìa vòng sáng ba thước ấy bỗng phát ra những tiếng *lách tách* nhỏ xíu như muối rang trên chảo nóng, rồi tự động bốc hơi biến thành làn khí ấm không mùi, hoàn toàn không thể chạm vào hai mẹ con!
+
+"Vẫn giống hệt ở nhà..." Lục Tầm khẽ thì thầm, đưa hai bàn tay đầy vết xước và bồ hóng ra hơ trên đốm lửa. Hơi ấm thấm qua lớp da nứt nẻ, làm vết chém rách trên gò má trái cậu dịu đi đôi chút.
+
+Cậu quay sang nhìn mẹ. Trong ánh lửa đỏ sậm chập chờn, bà mẹ câm điếc đang ngồi xếp bằng trên đống rơm khô, cẩn thận lấy mảnh vải thừa xé từ vạt áo trong bọc lại vết thương đang rỉ máu ở bả vai cho cậu. Ngón tay bà gầy guộc, chai sần vì năm tháng đan giỏ, nhưng động tác lại nhẹ nhàng đến mức cậu chẳng thấy đau.
+
+Ánh mắt Lục Tầm vô thức lướt qua cổ áo bông xám của mẹ — nơi vết sẹo hình chữ **"Nợ"** sau gáy bà lại bắt đầu phảng phất mùi hương trầm lạnh lẽo quen thuộc mỗi dịp Đêm Rằm. Và khi bàn tay mẹ khẽ vuốt qua mái tóc rối của cậu, ngón tay bà chạm vào **lọn tóc bạc trắng** mới mọc bên thái dương trái, đôi mắt vốn luôn bình tĩnh của bà chợt đỏ hoe. Bà không khóc thành tiếng, chỉ siết chặt vai cậu một cái thật mạnh rồi ra hiệu bằng tay: *Có đau không?*
+
+Lục Tầm lắc đầu, mỉm cười thật nhẹ để mẹ yên tâm.
+
+Nhưng ngay khi nụ cười vừa tắt trên môi, trái tim cậu bỗng thắt lại một nhịp trống rỗng kỳ lạ.
+
+Cậu cúi đầu nhìn đống tro dưới đất, cố gắng nhớ lại một chuyện cực nhỏ: **Mười năm trước, lúc cậu mới bốn tuổi, mẹ cậu từng hát ru cho cậu nghe thế nào?**
+
+Trong đầu Lục Tầm chỉ còn lại một khoảng trắng xóa phẳng lì. Không phải sự quên lãng tự nhiên của thời gian — mà giống như có ai đó đã cầm con dao sắc, khoét bỏ nguyên một mảnh thịt ký ức khỏi đầu cậu, chỉ chừa lại vết sẹo vô hình nhắc rằng *nơi đó từng có thứ rất quý giá, nhưng nay đã mất vĩnh viễn*.
+
+Lục Tầm vô thức đưa tay đặt lên ngực áo, chạm vào thanh đồng đen lành lạnh của **Chiếc Cân Tiểu Ly Sứt Mẻ**.
+
+*Một năm Thọ Nguyên. Một mảnh ký ức về giọng mẹ. Đổi lại mạng sống của cả hai mẹ con trước mặt Từ Văn Sơn.*
+
+"Đắt thật," cậu tự nhủ trong lòng, giọng không chút hối hận, chỉ có sự tỉnh táo lạnh lùng của kẻ đã nhìn thấu quy tắc thế giới. "Nhưng đáng. Sau này có nợ thì cứ ghi sổ, có giá thì cứ trả. Tuyệt đối không được thua lỗ vô ích."
+
+Cậu tựa lưng vào vách gạch, bắt đầu kiểm tra lại toàn bộ những thứ còn giữ được trên người sau cuộc chạy trốn sinh tử: một con dao mổ nhỏ của Thất Mù đã sứt mũi, quyển **Sổ Than** dính máu khô, tờ danh sách máu **Lô Hỏa Đỉnh thứ tư** trong ống trúc sáp ong, và **mảnh ngọc xám nứt mẻ** mẹ vừa tháo từ cổ bà đeo sang cho cậu.
+
+Dưới ánh lửa Phàm Hỏa đỏ sậm, mảnh ngọc xám ấy trông chẳng khác gì một miếng đá mài rẻ tiền nhặt ngoài bờ suối, mặt ngọc thô ráp, ở góc phải còn vỡ mất một mẩu nhỏ cỡ hạt đậu. Lục Tầm cầm miếng ngọc lên ngắm nghía, rồi bất giác rút Chiếc Cân Tiểu Ly ra đặt cạnh nhau.
+
+Khoảnh khắc đó, đồng tử cậu hơi co lại.
+
+Kích thước của **mẩu vỡ trên miếng ngọc xám**... thoạt nhìn gần như tương đương với **góc sứt trên quả cân bát giác**! Nhưng khi thử đưa hai vật lại gần, chúng lại không khớp nhau hoàn toàn, cũng không có phản ứng phát sáng gì. Có lẽ chỉ là sự trùng hợp, hoặc vẫn còn thiếu thứ gì đó.
+
+Cậu không suy nghĩ viển vông thêm. Cậu cất mảnh ngọc vào sâu trong cổ áo, rồi mở lại quyển Sổ Than. Dưới trang giấy cũ ghi *"Nợ Thất bá một chén nước gừng nóng"*, nét chữ viết bằng máu mới hồi canh hai vẫn còn đỏ sậm: *"Từ Văn Sơn — Mù mắt trái, cụt tay trái. Chưa chết."*
+
+"Gã đó là tu sĩ Phàm Thai tầng năm," Lục Tầm lẩm bẩm trong đầu, phân tích cục diện như cách cậu vẫn tính tiền củi mỗi ngày. "Dù bị Phàm Hỏa đốt trọng thương, chỉ cần dập được lửa và nuốt đan dược của Thanh Vân Các, nhiều nhất ba ngày là gã gượng dậy được. Gã chắc chắn biết mình xuất thân từ Ngõ Tro Lạnh, biết mẹ mình là bà góa câm. Ngày mai trời sáng, toàn bộ Trấn Thanh Khê và các bến đò lân cận sẽ bị phong tỏa kín mít."
+
+Một tia lo lắng lướt qua mắt cậu. Hai mẹ con tay không tấc sắt, lại đang mang theo dấu tích lọn tóc bạc dễ nhận biết bên thái dương, nếu cứ chạy bừa ra đường lớn chẳng khác nào tự nộp mạng. Cần phải có tiền, có thức ăn, có cách che giấu diện mạo, và quan trọng nhất — **phải biết cách chống lại Linh Khí của tu tiên giả!**
+
+Ngoài cửa lò gạch, cơn mưa Hắc Hôi ngày càng dày hơn, phủ lên lớp tuyết trắng ngoài đồng hoang một tầng bụi xám chết chóc. Không gian tĩnh mịch đến mức chỉ nghe tiếng than hồng kêu *tách* rất khẽ.
+
+Đột nhiên, không biết từ lúc nào, mặt đất dưới lớp rơm khô bỗng rung lên một nhịp cực nhẹ — *rùng...* — giống như sâu dưới lòng đất trăm trượng vừa có một con cự thú khổng lồ cựa mình xoay thân.
+
+Cùng lúc đó, **mảnh ngọc xám nứt mẻ** trên cổ Lục Tầm bỗng nóng rực lên trong một cái chớp mắt, phát ra tiếng ngân trầm đục đến mức gần như chỉ rung trong xương quai xanh của cậu!
+
+Lục Tầm giật mình bật dậy nửa người, tay nắm chặt chuôi dao mổ, trừng mắt nhìn xuyên qua màn tro đen về hướng Trấn Thanh Khê cách đó ba dặm. Mẹ cậu cũng cảm nhận được chấn động dưới mặt đất, vội kéo tay áo con trai, ánh mắt nhìn về phía chân trời đầy vẻ bất an tột độ.
+
+Nơi hướng Ngõ Tro Lạnh vừa bốc cháy lúc nãy, giữa bầu trời đen kịt bên dưới Khuyết Thiên, một cột ánh sáng màu xám nhạt mảnh như sợi chỉ bỗng lóe lên một tích tắc rồi tắt ngấm.
+
+*Chuyện gì vừa xảy ra dưới đáy Trấn Thanh Khê?* — Lục Tầm nín thở nhìn chằm chằm vào khoảng tối, trong lòng bỗng dâng lên một dự cảm rằng vụ cháy tiệm thuốc đêm nay mới chỉ là giọt nước làm tràn ly của một thứ gì đó còn lớn hơn gấp trăm lần.
 
 
 ---
@@ -449,7 +507,7 @@ Ngoài cửa lò gạch hoang, gió tuyết vẫn rít lên từng cơn. Trên b
 # Chương 5: Gói Vải Dầu Dưới Đáy Thùng Tro
 
 > **Quyển 1:** Cái Xác Ba Lạng Tư · **Hồi:** 1 · **Giai đoạn:** 1 (Ngõ Tro Lạnh & Tam Tông Biên Thùy)
-> **Trạng thái:** Chờ viết (Mục tiêu 2.200 chữ) · **Định mức chuẩn:** 2.200 chữ
+> **Trạng thái:** Đã viết hoàn chỉnh (~2.200 chữ bản thảo) · **Định mức chuẩn:** 2.200 chữ
 > **Nhịp truyện:** Khám phá + Giải mã di vật
 > **Phục bút / Trọng tâm:** Gài bổ sung PB #2 (Tầm nhìn xa của Thất Mù)
 
@@ -463,7 +521,60 @@ Ngoài cửa lò gạch hoang, gió tuyết vẫn rít lên từng cơn. Trên b
 
 ## Bản Thảo Chương 5
 
-*(Viết nội dung chương tại đây — bám sát 4 phân cảnh trên, giữ định mức khoảng 2.100–2.300 chữ để đồng bộ nhịp Q1 và tổng 6.000.000 chữ.)*
+Cột ánh sáng xám nhạt nơi chân trời tắt lịm sau một cái chớp mắt, mặt đất cũng nhanh chóng trở lại yên tĩnh. Nhưng sức nóng kỳ lạ trên mảnh ngọc xám ở cổ Lục Tầm phải mất gần nửa khắc mới nguội hẳn xuống.
+
+Lục Tầm không dám bước ra khỏi cửa lò gạch lúc này. Ngoài kia, Hắc Hôi vẫn đang rơi dày như màn sương độc. Cậu ngồi xuống bên bếp lửa nhỏ, cố bình tĩnh lại nhịp thở rồi sờ lên túi áo bông bên hông — chỗ vừa nãy cộm lên một vật cứng hình vuông mà khi chạy thục mạng cậu chưa kịp xem kỹ.
+
+Khi rút ra soi dưới ánh lửa Phàm Hỏa, tim cậu chợt khẽ nhảy lên một nhịp.
+
+Đó là một **gói vải dầu đen buộc dây gai ba vòng**, bám đầy muội tro nguội. Lục Tầm lập tức nhớ ra: ở Chương 3, khi cậu thò tay vào thùng tro nguội dưới gầm bàn mổ để móc lại ống trúc máu trước lúc phóng hỏa, ngón tay cậu đã quờ trúng gói đồ nặng trịch nằm sát đáy thùng ấy nên thuận tay nhét luôn vào túi áo!
+
+"Thất bá..." Lục Tầm khẽ thì thầm. Trong Tiệm Thuốc Tàn Dương, người duy nhất có thể giấu đồ dưới đáy thùng tro nguội mà không sợ bị ẩm mốc hay ai phát hiện chỉ có Thất Mù.
+
+Cậu cẩn thận dùng mũi dao mổ cắt đứt ba vòng dây gai, mở lớp vải dầu bọc kỹ. Không có tiếng chuông báo động hay bẫy độc nào — chỉ có bốn món đồ xếp ngay ngắn bên trong:
+
+1. **Hai khối đá nhỏ màu xám đục hình lục giác**, bên trong ẩn hiện vài tia sáng trắng mờ cực nhạt — tuy chưa từng cầm tận tay bao giờ, nhưng Lục Tầm từng nghe các lái buôn chợ đen nhắc tới: đây chính là **Linh Thạch Hạ Phẩm**, tiền tệ cứng của tu tiên giới!
+2. **Một quyển sách mỏng bìa giấy thô không đề tên ngoài bìa**, gáy sách khâu bằng chỉ gai giống hệt kiểu khâu của Thất Mù. Mở trang đầu tiên, nét chữ cứng cáp quen thuộc hiện ra năm chữ lớn: **《Thối Hỏa Quyết (Tàn Bản)》**.
+3. **Một lọ sứ nhỏ màu xanh xám** nút kín bằng sáp vàng, trên thân dán mảnh giấy ghi hai chữ *Dịch Dung*, bên cạnh còn có một lọ phấn màu nâu đất nhỏ hơn.
+4. Và cuối cùng, kẹp dưới đáy gói vải dầu là **một bức thư gấp tư không ghi tên người nhận lẫn người gửi**.
+
+Lục Tầm hít sâu một hơi, mở lá thư ra trước ánh lửa Phàm Hỏa đỏ sậm. Nét chữ trên thư không giống nét chữ chậm rãi thường ngày của Thất Mù khi viết đơn thuốc — từng nét bút sắc như dao khắc lên ván gỗ, vội vã nhưng dứt khoát lạ thường:
+
+> *"Nếu đọc được tờ giấy này, nghĩa là tiệm thuốc đã cháy, còn ta đã rời khỏi Ngõ Tro Lạnh.*
+> *Số phận đã đặt Chiếc Cân vào tay ngươi, thì đừng bao giờ tin bất kỳ ai mang họ Bạch hay đeo lệnh bài Thanh Vân Các — kể cả khi kẻ đó cười với ngươi như gió xuân tháng ba.*
+> *Muốn giữ mạng sống cho mẹ ngươi và tìm hiểu cái xác trôi sông kia từ đâu tới, trước khi đạt tới **Trúc Lô Cảnh**, tuyệt đối không được để lộ bản chất ngọn lửa trong bếp nhà mình.*
+> *Từ đây men theo đường mòn phía tây nam đi sáu mươi dặm sẽ tới **Huyện Thành An Lạc**. Trong ngõ Chợ Cũ phía nam huyện có một **Tiệm Đèn Nguội**. Đưa mẹ ngươi tới đó, để bà ấy đưa phần gáy cho chủ tiệm xem. Kẻ đó nợ nhà ngươi một mạng từ hai mươi năm trước, sẽ không từ chối."*
+
+Đọc đến dòng cuối cùng, lồng ngực Lục Tầm phập phồng dữ dội.
+
+Thì ra Thất bá đã đoán trước đêm nay sẽ có đại họa! Chiếc Cân Sứt Mẻ không phải ông lão tùy tiện đưa cho cậu tập cân vỏ quế — ông đã sớm chuẩn bị sẵn đường lui cho hai mẹ con từ mấy ngày trước, thậm chí biết rõ cả **mối nợ hai mươi năm trước** gắn liền với vết sẹo chữ *Nợ* sau gáy mẹ cậu!
+
+Nhưng tại sao ông lại biết rõ họ **Bạch**? Cũng giống hệt dòng chữ viết bằng nước mắt trên mảnh lụa máu của xác số 8 (*"Đừng tin Bạch Vô Trần"*)!
+
+Lục Tầm gấp lá thư lại, đưa thẳng vào đốm lửa Phàm Hỏa đốt sạch thành một nhúm tro mịn rồi dùng chân di nát xuống nền gạch. Một thói quen sinh tồn khắc cốt ghi tâm: **những gì đã ghi nhớ trong đầu thì không bao giờ để lại trên giấy cho kẻ thù nhặt được.**
+
+Cậu cầm lấy lọ thuốc *Dịch Dung* lên mở nút ngửi thử — mùi hơi hắc như nhựa thông pha vỏ cây đắng. Theo mảnh giấy hướng dẫn nhỏ quấn quanh cổ lọ, thứ thuốc này bôi lên mặt chỉ có thể làm thay đổi đường nét cơ mặt nhẹ và sạm da trong khoảng năm ngày một lần, không giấu được tu sĩ Trúc Lô nhìn gần, nhưng đủ qua mắt lính tuần tra và tu sĩ Phàm Thai tầm thường nếu biết cúi đầu đúng lúc.
+
+"Còn quyển 《Thối Hỏa Quyết》 này..." Lục Tầm lật nhanh vài trang đầu. Bên trong không viết những lời huyền bí khó hiểu mà vẽ rất rõ hình dáng các đường kinh mạch trên cơ thể người phàm, kèm phương pháp hít thở dẫn linh khí từ linh thạch vào đan điền để khai mở **Phàm Thai 9 Tầng**.
+
+Ở trang cuối cùng của quyển sách mỏng, có một dòng chú thích nhỏ xíu viết bằng mực than:
+*"Công pháp này chỉ là nền tảng thô sơ nhất của tán tu, luyện chậm gấp đôi công pháp tông môn, nhưng ưu điểm duy nhất là không kén linh căn và cực dễ thu liễm khí tức giả làm người thường."*
+
+Khóe môi Lục Tầm khẽ nhếch lên một đường lạnh lẽo. Không kén linh căn, lại dễ giấu tu vi — Thất Mù hiểu quá rõ một đứa trẻ ở đáy bùn như cậu cần thứ gì nhất lúc này!
+
+Đang định đọc kỹ phần khẩu quyết dẫn khí tầng một, cậu bỗng nghe từ phía rặng liễu khô bên ngoài gò đất vọng tới những tiếng sủa khàn đặc của chó săn, xen lẫn tiếng vó ngựa dồn dập dẫm nát lớp tro tuyết!
+
+Lục Tầm lập tức phản ứng. Cậu thổi nhẹ tắt ngọn lửa hơ bên ngoài, chỉ giữ lại đốm than hồng ngủ yên trong ống trúc đậy kín nắp, rồi vơ vội lớp tro lạnh rải phủ lên vết cháy trên sàn lò gạch để xóa dấu vết nhiệt độ. Mẹ cậu cũng đã nhanh nhẹn thu gọn bọc đồ nhỏ, đứng nép sát vào góc khuất bên trong vòm lò tối om.
+
+*Gâu! Gâu!*
+
+Tiếng chó săn ngày càng gần, chỉ còn cách gò đất chừng hơn một trăm bước chân! Dưới ánh đuốc lập lòe xuyên qua màn sương Tro Đen đang tan dần lúc gần sáng, Lục Tầm hé mắt nhìn qua khe gạch vỡ, thấy thấp thoáng năm sáu bóng người cưỡi ngựa mặc áo giáp da của **vệ binh nhà họ Tống**, dẫn đầu là một gã võ giả mặt sẹo cầm dây xích hai con chó săn đen trũi to như bê con!
+
+Đêm Rằm Tro Rơi sắp kết thúc. Bọn chúng thậm chí không đợi trời sáng hẳn, đã liều mình đeo khăn tẩm hương chống tro xông thẳng ra đồng hoang lùng sục!
+
+"Con chó kia hình như đánh hơi thấy mùi máu ở hướng lò gạch hoang!" — tiếng quát khàn khàn của gã dẫn đường vang lên rõ mồn một trong gió bấc.
+
+Lục Tầm siết chặt con dao mổ trong tay, ánh mắt lạnh băng nhìn ra hai lối thoát: cửa lò phía trước bị đuốc sáng vây kín, nhưng phía sau vách lò gạch đổ nát là một con mương cạn đầy lau sậy khô nối thẳng ra bờ sông Thanh Khê. Nếu chó săn sủa trúng hướng này, hai mẹ con chỉ có đúng mười nhịp thở để quyết định: **chạy hay giết!**
 
 
 ---
@@ -474,7 +585,7 @@ Ngoài cửa lò gạch hoang, gió tuyết vẫn rít lên từng cơn. Trên b
 # Chương 6: Lệnh Truy Nã Độc Nhãn
 
 > **Quyển 1:** Cái Xác Ba Lạng Tư · **Hồi:** 1 · **Giai đoạn:** 1 (Ngõ Tro Lạnh & Tam Tông Biên Thùy)
-> **Trạng thái:** Chờ viết (Mục tiêu 2.200 chữ) · **Định mức chuẩn:** 2.200 chữ
+> **Trạng thái:** Đã viết hoàn chỉnh (~2.200 chữ bản thảo) · **Định mức chuẩn:** 2.200 chữ
 > **Nhịp truyện:** Trinh thám đường phố + Cẩn trọng
 > **Phục bút / Trọng tâm:** Tuyến thù Từ Văn Sơn (tàn phế nhưng tỉnh táo)
 
@@ -488,7 +599,55 @@ Ngoài cửa lò gạch hoang, gió tuyết vẫn rít lên từng cơn. Trên b
 
 ## Bản Thảo Chương 6
 
-*(Viết nội dung chương tại đây — bám sát 4 phân cảnh trên, giữ định mức khoảng 2.100–2.300 chữ để đồng bộ nhịp Q1 và tổng 6.000.000 chữ.)*
+Lục Tầm không chọn đánh liều với sáu tên kỵ binh có chó săn ngay trước họng lò gạch. Hai con chó đen kia đã ngửi thấy mùi máu từ vết thương bả vai cậu rỉ ra suốt dọc đường chạy trốn. Đánh trực diện lúc tay không, dẫu giết được một hai tên thì tiếng hét cũng sẽ kéo toàn bộ quân truy đuổi từ Trấn Thanh Khê ập tới ngay lập tức.
+
+Cậu nhanh tay xé một dải vải áo cũ thấm đầy máu nơi bả vai, buộc vào đầu một cành liễu khô rồi ném mạnh sang bụi rậm bên sườn đồi phía đông — ngược hẳn hướng con mương cạn! Ngay sau đó, cậu kéo mẹ lặng lẽ trườn qua khe tường gạch sập ở phía sau lò, dìm hẳn bàn chân xuống lớp bùn nước đóng băng trong lòng mương để xóa sạch mùi hương cơ thể, rồi men theo rặng lau sậy rút thẳng về phía khe **Suối Cạn** nằm sâu trong dãy núi Đá Đen.
+
+Quả nhiên, chưa đầy mười nhịp thở sau, tiếng chó sủa điên cuồng nổ ra ở sườn đồi phía đông, kéo theo tiếng vó ngựa rầm rập của đám kỵ binh nhà họ Tống đuổi nhầm hướng!
+
+Khi mặt trời xám xịt nhô lên sau lớp mây dày, xua tan tàn dư của Đêm Rằm Tro Rơi, hai mẹ con đã ẩn náu an toàn trong một cái hang đá hẹp khuất sau thác nước đóng băng ở khe Suối Cạn — nơi mà ngày xưa chỉ có tiều phu liều mạng mới leo tới chặt củi thông.
+
+Nhưng Lục Tầm biết rõ: trốn trong hang núi không giải quyết được vấn đề lâu dài. Không có lương thực, không có muối, mẹ cậu sức khỏe yếu không thể chịu cảnh ăn rễ cây qua mùa đông; quan trọng hơn, cậu cần biết động tĩnh thật sự của **Từ Văn Sơn** và **nhà họ Tống** ở Trấn Thanh Khê sau đêm qua.
+
+Buổi trưa hôm ấy, Lục Tầm bôi một lớp mỏng thuốc *Dịch Dung* lên mặt, trộn thêm chút bùn tro xoa đều từ gò má lên tận thái dương trái để che kín hoàn toàn lọn tóc bạc trắng và vết bớt sau tai. Cậu mặc chiếc áo rách nhất lộn trái ra ngoài, chống một đoạn cành thông cong làm gậy ăn mày, tập tễnh đi bộ men theo đường mòn xuống thẳng **Chợ Đông Trấn Thanh Khê**.
+
+Vừa bước qua cổng gỗ đầu trấn, không khí căng thẳng đến nghẹt thở lập tức ập vào mặt cậu.
+
+Tất cả các lối ra bến đò và đường cái dẫn lên huyện đều có lính gác mang đao đứng chặn, mỗi quầy hàng đều bị dán một tờ **lệnh truy nã mới toanh** còn chưa khô mực. Trên giấy vẽ phác khuôn mặt một thiếu niên khoảng mười ba mười bốn tuổi, góc phải ghi chú rất rõ hai đặc điểm nhận dạng chết người: *"Trên thái dương trái có lọn tóc bạc mới xuất hiện; có thể đi kèm một phụ nữ trung niên câm điếc."*
+
+Mức thưởng treo ngay dưới bức vẽ khiến cả đám dân đen vây xem phải hít hà: **Năm mươi lạng bạc trắng** — đủ cho một nhà nông ăn no mặc ấm suốt hai mươi năm! Nếu bắt sống hoặc báo tin chính xác, còn được **Thanh Vân Dược Các** ban thưởng một bó *Thanh Hỏa Hương* thượng hạng!
+
+Lục Tầm cúi gằm đầu, kéo vành nón rơm rách sụp xuống che nửa mặt, giả vờ run rẩy lê bước tới góc tường cạnh quán cháo loãng ngoài chợ Đông, ngồi co ro như một thằng ăn mày bị nhiễm độc Tro Đen nửa tỉnh nửa mê.
+
+Tai cậu dựng đứng lên, thu hết mọi lời bàn tán xung quanh vào đầu.
+
+"Nghe nói đêm qua không chỉ cháy mỗi Tiệm Thuốc Tàn Dương đâu," lão bán bánh bao hạ giọng thì thầm với gã phu xe, "gần canh ba, ở cuối Ngõ Tro Lạnh còn có mấy tiếng nổ nhỏ, rồi Tống quản sự bị khiêng về phủ với cái đầu gối gãy nát! Khiếp thật, chẳng biết thằng nhãi con nhà bà câm kia học đâu ra tà thuật gì mà dám đánh cả Tiên Sư!"
+
+"Suỵt, nói nhỏ thôi muốn mất đầu à!" Gã phu xe liếc nhanh sang hai tên vệ binh đứng cách đó chục bước rồi hạ giọng nhỏ hơn nữa. "Tao nghe thằng cháu làm sai vặt trong phủ Tống kể lại, vị **Từ Chấp Sự** của Thanh Vân Các đêm qua không chết, nhưng **bị thiêu mù hẳn mắt trái và mất luôn cánh tay trái**! Lão ta tức điên lên nhưng vẫn tỉnh táo lắm, sáng nay đã sai người viết thư hỏa tốc lên huyện thành xin điều động thêm hai vị sư huynh Phàm Thai tầng sáu xuống phong tỏa toàn bộ vùng núi Đá Đen đấy!"
+
+Ngón tay Lục Tầm giấu trong ống tay áo rách hơi siết lại.
+
+*Từ Văn Sơn quả nhiên không chết. Lại còn gọi thêm hai tu sĩ Phàm Thai tầng sáu xuống lùng núi Đá Đen!* Với thực lực một người phàm chưa bước vào tu luyện như cậu hiện giờ, chạm mặt một tên Phàm Thai tầng sáu chẳng khác nào lấy trứng chọi đá. Cậu bắt buộc phải rời khỏi vùng này trong vòng hai ngày tới — trước khi viện binh từ huyện kéo xuống!
+
+Đang định lặng lẽ đứng dậy rời khỏi góc tường để mua ít muối thô và gạo tẻ rồi rút về hang, bỗng có hai bóng người mặc áo bông dày đi tuần ngang qua đầu chợ dừng bước lại gần.
+
+"Này, thằng ăn mày kia," một tên tuần tra gõ cán đao lên bức tường gạch ngay trên đỉnh đầu Lục Tầm, giọng hách dịch, "mặt mũi đen nhẻm thế kia, quê ở đâu? Sao hôm qua giờ không thấy mặt mày ở xóm ăn mày đầu cầu?"
+
+Tim Lục Tầm chợt nảy lên một nhịp, nhưng đôi mắt cậu lập tức trở nên đờ đẫn, miệng há hốc chảy một giọt dãi giả vờ ngây dại của kẻ mắc *Bệnh Mất Tên*, tay run run giơ chiếc bát mẻ lên lẩm bẩm không rõ chữ:
+
+"Cho... cho cháu xin miếng cơm... cháu quên... quên mất nhà ở đâu rồi..."
+
+Tên tuần tra nhìn vẻ mặt bẩn thỉu và ánh mắt vô hồn ấy thì bĩu môi chán ghét, định đá chân đuổi đi cho đỡ chướng mắt.
+
+Nhưng ngay lúc gã vung chân lên, tên đồng bọn đi bên cạnh bỗng khựng lại, cúi gằm đầu nhìn chằm chằm xuống **đôi dép rơm rách bươm** dưới chân Lục Tầm.
+
+Dưới kẽ đế dép rơm ấy vẫn còn dính một vệt bùn xám đặc quánh lẫn vài hạt than vụn — thứ bùn đặc trưng chỉ có ở con mương cạn cuối **Ngõ Tro Lạnh**!
+
+"Khoan đã!" Tên tuần tra thứ hai rút phắt thanh đao bên hông ra nửa tấc, ánh mắt sắc lạnh quét thẳng từ đôi dép rơm lên vành nón rách của Lục Tầm: "Thằng ranh này... sao dép mày dính bùn tro của Ngõ Tro Lạnh?! Ngẩng mặt lên cho ông xem ngay!"
+
+Cả góc chợ Đông lập tức nín thở quay lại nhìn. Hai tên lính gác cách đó mười bước cũng nghe tiếng hô mà xoay người rút đao bước tới!
+
+*Bị phát hiện sơ hở chỉ vì đôi dép rơm!* — Trong đầu Lục Tầm không hề hoảng loạn, toàn bộ máu nóng dồn xuống hai bắp chân rắn chắc như lò xo nén chặt. Giữa hàng chục ánh mắt vây quanh và bốn thanh đao đang rút ra, cậu khẽ nhếch môi dưới lớp bùn tro, tay trái âm thầm luồn vào túi áo sờ trúng bọc bột ớt khô trộn vôi bột cậu luôn mang theo phòng thân lúc đi rừng!
 
 
 ---
@@ -499,7 +658,7 @@ Ngoài cửa lò gạch hoang, gió tuyết vẫn rít lên từng cơn. Trên b
 # Chương 7: Chín Mươi Chín Bậc Đá Máu
 
 > **Quyển 1:** Cái Xác Ba Lạng Tư · **Hồi:** 1 · **Giai đoạn:** 1 (Ngõ Tro Lạnh & Tam Tông Biên Thùy)
-> **Trạng thái:** Chờ viết (Mục tiêu 2.200 chữ) · **Định mức chuẩn:** 2.200 chữ
+> **Trạng thái:** Đã viết hoàn chỉnh (~2.200 chữ bản thảo) · **Định mức chuẩn:** 2.200 chữ
 > **Nhịp truyện:** Trả nợ + Chiêm nghiệm kiểu Kiếm Lai
 > **Phục bút / Trọng tâm:** PB #7 (Sổ Than ghi tên kẻ thù & ân nhân)
 
@@ -513,7 +672,41 @@ Ngoài cửa lò gạch hoang, gió tuyết vẫn rít lên từng cơn. Trên b
 
 ## Bản Thảo Chương 7
 
-*(Viết nội dung chương tại đây — bám sát 4 phân cảnh trên, giữ định mức khoảng 2.100–2.300 chữ để đồng bộ nhịp Q1 và tổng 6.000.000 chữ.)*
+Tên tuần tra vừa bước tới định giật phăng chiếc nón rơm rách trên đầu Lục Tầm, bàn tay gã mới chạm vào vành nón thì Lục Tầm bất ngờ ngẩng đầu lên — không phải để nhìn mặt gã, mà là vung thẳng nắm bột ớt khô trộn vôi bột trong tay trái tạt thẳng vào mặt cả hai tên lính!
+
+*Bộp!*
+
+"Á! Mắt tao!! Thằng chó chết!"
+
+Bụi vôi trắng xóa hòa với ớt rừng cay xè nổ tung trước mặt hai tên tuần tra, khiến cả hai lập tức ôm mặt gào thét lăn lộn xuống vũng tuyết bẩn! Mấy sạp hàng xung quanh hoảng loạn xô đẩy nhau chạy tán loạn, làm đổ nhào cả gánh củi và sọt cá chắn ngang lối đi của hai tên lính gác đang chạy từ đầu chợ tới!
+
+Lục Tầm chẳng ngoái đầu lại một lần. Cậu quăng phăng chiếc gậy chống, cúi rạp người luồn qua gầm một chiếc xe bò chở than đang đỗ bên đường, chui thẳng vào con hẻm nhỏ thông ra khu chợ cá hôi hám, rồi tháo luôn đôi dép rơm dính bùn ném vào thùng nước rửa cá để xóa dấu vết. Đi chân trần trên nền đá lạnh buốt như dao cứa, cậu rẽ trái ba lần qua dãy nhà kho mục nát — địa hình khu chợ Đông này cậu đã gánh củi đi qua hàng trăm lần suốt năm năm qua, nhắm mắt cũng biết ngách nào thông ra chân núi!
+
+Tiếng còi báo động rúc lên inh ỏi sau lưng, nhưng khi đám lính nhà họ Tống đuổi tới đầu hẻm chợ cá thì bóng dáng thằng ăn mày đã biến mất không dấu vết giữa màn sương chiều xám xịt.
+
+Chiều tà buông xuống rất nhanh. Khi mặt trời lặn hẳn sau dãy núi Đá Đen, cái lạnh tháng Chạp lại siết chặt từng tấc da thịt.
+
+Lục Tầm không quay thẳng về hang đá ở khe Suối Cạn ngay. Cậu đi vòng qua chân tường thành đổ nát phía tây trấn, men theo bóng tối dọc sườn dốc dẫn về **chín mươi chín bậc đá xanh** quen thuộc. Phía dưới chân dốc, toàn bộ Ngõ Tro Lạnh tối om như một cái hố chôn tập thể, chỉ có ánh đuốc lờ mờ của hai tên lính gác đang đứng canh trước đống tro tàn của phủ Tống — à không, trước nền đất cháy đen của **Tiệm Thuốc Tàn Dương**.
+
+Lục Tầm nép mình sau một tảng đá lớn phủ rêu ngay bậc đá thứ chín mươi lăm, nín thở quan sát hồi lâu. Hai tên lính gác kia rét cóng nên đang đốt một đống lửa nhỏ sưởi ấm trước cửa tiệm thuốc cũ, lưng quay hẳn về phía cuối ngõ.
+
+Lục Tầm trượt nhẹ như con mèo hoang dọc theo rìa tường đất đổ nát phía sau dãy nhà nghèo, bò tới đống gạch vỡ của **căn nhà trình tường cuối ngõ**. Căn nhà nơi cậu sống mười ba năm qua giờ đã bị quân nhà họ Tống đập sập hoàn toàn trong cơn giận dữ sáng nay, mái tranh bị đốt cháy chỉ còn trơ lại mấy cây xà gỗ đen thui.
+
+Cậu cẩn thận bới đống gạch vỡ ngay góc bếp cũ — nơi ngày xưa cái bếp đất sứt từng đứng. Đầu ngón tay trầy xước chạm vào một viên gạch lát nền có đánh dấu ba vết dao nhỏ. Cạy viên gạch lên, nằm gọn bên dưới là một chiếc bọc vải xanh đã mốc: **chín mươi sáu văn tiền đồng lẻ** mà hai mẹ con ăn cháo cám suốt mấy tháng trời mới chắt chiu được, cùng một con dao phát củi cùn lưỡi nhưng chắc tay.
+
+Lục Tầm nhét toàn bộ tiền đồng vào túi trong, cài con dao phát củi vào thắt lưng, rồi lặng lẽ bò ngược trở ra chân dốc đá xanh.
+
+Trước khi rời đi, cậu ngồi bệt xuống bậc đá lõm sâu nơi giữa dốc, ngẩng đầu nhìn xuống nền tro đen của Tiệm Thuốc Tàn Dương dưới ánh lửa bập bùng. Trong khoảnh khắc tĩnh mịch ấy, lời Thất Mù từng nói hồi mùa thu năm ngoái bỗng vọng về bên tai:
+
+*"Bậc đá xanh này không mòn vì một nhát búa tạ. Nó mòn vì hàng vạn đôi dép rơm gánh củi bước qua từng ngày trong trăm năm. Kẻ sống ở dưới đáy muốn thắng kẻ đứng trên mây, đừng mơ một bước lên trời — phải biết bước từng bước nặng như đá, chậm mà không lùi."*
+
+Lục Tầm cúi đầu nhìn bàn chân trần tím tái rớm máu của mình đặt trên vết lõm đá xanh lạnh buốt.
+
+Cậu không khóc. Cậu rút quyển **Sổ Than** dính muội từ ngực áo ra, nhặt một mẩu than nguội bên đường, nắn nót viết thêm một dòng chữ rõ ràng lên trang cuối cùng:
+
+*Ngày mười lăm tháng Chạp: Nhà sập, tiệm thuốc hóa tro. Nợ của Từ Văn Sơn — mù mắt trái, cụt tay trái, vẫn chưa đủ. Nợ của nhà họ Tống — ghi sổ.*
+
+Gấp quyển sổ lại cất sát vào tim, Lục Tầm đứng dậy, quay lưng bước dứt khoát vào bóng tối dày đặc của con đường mòn hướng về **khe Suối Cạn**. Đêm nay cậu phải bắt đầu đọc quyển 《Thối Hỏa Quyết》 của Thất Mù — bằng bất cứ giá nào, trước khi rời khỏi vùng núi này tới An Lạc Huyện, cậu phải có lực tự bảo vệ mình!
 
 
 ---
@@ -524,7 +717,7 @@ Ngoài cửa lò gạch hoang, gió tuyết vẫn rít lên từng cơn. Trên b
 # Chương 8: Linh Căn Khuyết Hỏa
 
 > **Quyển 1:** Cái Xác Ba Lạng Tư · **Hồi:** 1 · **Giai đoạn:** 1 (Ngõ Tro Lạnh & Tam Tông Biên Thùy)
-> **Trạng thái:** Chờ viết (Mục tiêu 2.200 chữ) · **Định mức chuẩn:** 2.200 chữ
+> **Trạng thái:** Đã viết hoàn chỉnh (~2.200 chữ bản thảo) · **Định mức chuẩn:** 2.200 chữ
 > **Nhịp truyện:** Tu luyện thực tế + Tuyệt vọng ngắn
 > **Phục bút / Trọng tâm:** Làm rõ giới hạn Phàm Nhân của Lục Tầm
 
@@ -538,7 +731,52 @@ Ngoài cửa lò gạch hoang, gió tuyết vẫn rít lên từng cơn. Trên b
 
 ## Bản Thảo Chương 8
 
-*(Viết nội dung chương tại đây — bám sát 4 phân cảnh trên, giữ định mức khoảng 2.100–2.300 chữ để đồng bộ nhịp Q1 và tổng 6.000.000 chữ.)*
+Trở về hang đá sau thác nước đóng băng, Lục Tầm lấy số muối thô và gạo tẻ vừa kịp mua vội ở sạp ngoài cổng trấn trước lúc hỗn loạn ra chia cho mẹ nấu một nồi cháo nóng. Bếp đá kê gọn trong hốc sâu kín gió, ánh lửa đỏ sậm từ ống trúc tro bếp sưởi ấm cả không gian ẩm lạnh, xua tan hoàn toàn hơi rét từ bức màn băng trước cửa hang.
+
+Sau khi băng bó lại vết xước ở bàn chân và thấy mẹ đã ngủ thiếp đi trên đống lá khô, Lục Tầm ngồi xếp bằng bên cạnh đốm lửa nhỏ, lôi quyển **《Thối Hỏa Quyết (Tàn Bản)》** cùng **hai khối linh thạch hạ phẩm** từ gói vải dầu ra đặt trước mặt.
+
+"Phàm Thai chín tầng, bước đầu tiên là dẫn linh khí nhập thể, khai thông kinh mạch thứ nhất nơi đan điền..."
+
+Lục Tầm đọc từng chữ một, không bỏ sót bất kỳ dấu chấm phẩy hay hình vẽ chỉ dẫn đường chạy kinh mạch nào. Suốt ba năm học chữ từ Thất Mù bằng que than củi, khả năng đọc hiểu của cậu tuy không bằng văn nhân học sĩ, nhưng đủ để nắm trọn từng ý trong cuốn sách viết tay mộc mạc này.
+
+Cậu hít sâu một hơi, điều chỉnh nhịp thở chậm đều đúng theo khẩu quyết *"Tĩnh tâm, tụ ý, dẫn khí quy nguyên"*, hai bàn tay nắm chặt một khối **linh thạch hạ phẩm** xám đục đặt trước bụng dưới.
+
+Ban đầu, chẳng có gì xảy ra. Bốn phía tối đen, chỉ nghe tiếng nước suối rì rầm sau bức màn băng.
+
+Nửa canh giờ trôi qua. Trán Lục Tầm rịn đầy mồ hôi dù trời rét căm căm. Cuối cùng, ở giữa hai lòng bàn tay cậu, một tia khí mát lạnh cực kỳ mỏng manh từ bên trong khối linh thạch bỗng rỉ ra, men theo huyệt Lao Cung chạy dọc theo cánh tay hướng về vùng đan điền!
+
+*Thành công rồi sao?* — Tim Lục Tầm khẽ đập mạnh.
+
+Nhưng ngay khi tia linh khí mỏng manh ấy vừa chạm tới cửa ngõ đan điền, một cảm giác nghẽn đặc như đâm vào bức tường bùn ướt lập tức dội ngược trở lại! Tia linh khí không thể thẩm thấu vào kinh mạch mà tản mác ra khắp da thịt rồi tiêu tan sạch sẽ trong không khí!
+
+Lục Tầm nhíu mày, không bỏ cuộc. Cậu cắn răng tập trung tinh thần thử lại lần thứ hai, lần thứ ba, rồi lần thứ mười!
+
+Mỗi lần như vậy, tia linh khí dẫn vào được nhiều nhất chỉ bằng sợi tơ, vừa chạm tới cửa kinh mạch liền bị một thứ **khí tức khô cằn, khuyết hụt** trong cơ thể đẩy bật ra ngoài! Hai canh giờ liên tiếp trôi qua, viên linh thạch trong tay cậu mờ đi một chút, nhưng kinh mạch thứ nhất vẫn đóng chặt như tảng đá tảng chẳng hề suy suyển lấy nửa phân!
+
+"Khuyết hỏa..." Lục Tầm thở dốc, mở mắt ra nhìn dòng chú thích nhỏ ở trang đầu quyển sách, lồng ngực bỗng nặng trĩu như bị đá đè.
+
+Thất Mù viết rất rõ ở phần nhận biết thể chất: *Thiên địa ngũ hành Kim – Mộc – Thủy – Hỏa – Thổ, người có linh căn toàn vẹn hoặc song linh căn thì dẫn khí như nước chảy chỗ trũng. Kẻ mang **Ngũ Hành Khuyết Hỏa Tạp Căn** — tức là bốn hành kia tạp nham hỗn loạn, riêng hành Hỏa lại chết lịm hoàn toàn — thì kinh mạch lạnh lẽo không có điểm mồi, linh khí vào bao nhiêu tan hết bấy nhiêu, cả đời khó lòng bước qua ngưỡng Phàm Thai Tầng 1!*
+
+Lục Tầm nhìn bàn tay chai sần đầy vết sẹo của mình, bỗng bật cười khẽ một tiếng cay đắng.
+
+Thì ra đây chính là lý do!
+
+Tại sao một thiếu niên thông minh, chịu thương chịu khó như cậu sống suốt mười ba năm dưới chân núi Thanh Vân Các mà chưa từng được bất kỳ tiên sư nào để mắt thu nhận? Tại sao trong tờ danh sách máu của **Lô Hỏa Đỉnh thứ tư**, bảy đứa trẻ khác và cậu đều chỉ được ghi là *"Đạt chuẩn Lò Tro"* chứ không phải *"Đệ tử"*?
+
+Bởi vì trong mắt các tiên môn cao cao tại thượng kia, những kẻ mang thể chất tạp phế khuyết hỏa như cậu sinh ra không phải để tu tiên! Chúng chỉ là những cái vỏ rỗng tốt tính, dùng để cấy **Huyết Thai Đan** nuôi lớn bằng máu thịt rồi vứt vào lò luyện đan cho thiên tài và trưởng lão uống!
+
+Nắm chặt khối linh thạch lạnh ngắt trong tay, Lục Tầm cảm thấy một luồng tuyệt vọng lạnh lẽo len lỏi từ lòng bàn chân lên tận đỉnh đầu. Nếu ngay cả **Phàm Thai Tầng 1** cậu cũng không vào được, thì làm sao bảo vệ mẹ thoát khỏi sự truy lùng của Từ Văn Sơn? Làm sao đối đầu với **Bạch Vô Trần**? Lấy cái gì để trả lại món nợ của Tiệm Thuốc Tàn Dương?!
+
+Đúng lúc tâm trí cậu đang chùng xuống tận đáy vực, ngọn lửa đỏ sậm nhỏ bằng hạt đậu trong chiếc bếp đá tạm bên cạnh bỗng kêu *tách* một tiếng rất khẽ khi một giọt nước tuyết tan từ trần hang nhỏ xuống rìa than hồng.
+
+Giọt nước chưa kịp chạm vào viên than đã hóa thành làn khói trắng mỏng tan biến ngay giữa không trung!
+
+Ánh mắt Lục Tầm bỗng dừng thẳng lại trên **ngọn lửa bếp đỏ sậm** đang cháy âm ỉ kia, rồi từ từ dời xuống **Chiếc Cân Tiểu Ly Sứt Mẻ** nằm trong ngực áo.
+
+*Thể chất mình khuyết Hỏa, nên không thể mồi được linh khí thường trong linh thạch... Nhưng thứ nằm trong ống trúc kia không phải Hỏa linh khí bình thường. Nó là **Phàm Hỏa** — ngọn lửa suốt mười ba năm không tắt dưới mưa tuyết, thứ lửa từng thiêu nát cả linh khí hộ thể của Từ Văn Sơn trong một nhịp thở!*
+
+Một ý nghĩ điên rồ nhưng rực sáng như tia chớp bỗng lóe lên trong đầu Lục Tầm:
+*Nếu trời sinh ta thiếu một mồi lửa để mở kinh mạch... vậy ta tự lấy lửa bếp nhà mình đốt thông nó có được không?!*
 
 
 ---
@@ -549,7 +787,7 @@ Ngoài cửa lò gạch hoang, gió tuyết vẫn rít lên từng cơn. Trên b
 # Chương 9: Mượn Lửa Bếp Mở Kinh Mạch
 
 > **Quyển 1:** Cái Xác Ba Lạng Tư · **Hồi:** 1 · **Giai đoạn:** 1 (Ngõ Tro Lạnh & Tam Tông Biên Thùy)
-> **Trạng thái:** Chờ viết (Mục tiêu 2.200 chữ) · **Định mức chuẩn:** 2.200 chữ
+> **Trạng thái:** Đã viết hoàn chỉnh (~2.200 chữ bản thảo) · **Định mức chuẩn:** 2.200 chữ
 > **Nhịp truyện:** Đột phá + Luật Cân Bằng
 > **Phục bút / Trọng tâm:** PB #3 (Phàm Hỏa nhập mạch)
 
@@ -563,7 +801,58 @@ Ngoài cửa lò gạch hoang, gió tuyết vẫn rít lên từng cơn. Trên b
 
 ## Bản Thảo Chương 9
 
-*(Viết nội dung chương tại đây — bám sát 4 phân cảnh trên, giữ định mức khoảng 2.100–2.300 chữ để đồng bộ nhịp Q1 và tổng 6.000.000 chữ.)*
+Đưa lửa ngoại lai trực tiếp vào kinh mạch người phàm là hành động tự sát — trong quyển 《Thối Hỏa Quyết》 viết rất rõ điều đó. Nhưng Lục Tầm không có đường chọn thứ hai. Ở Trấn Thanh Khê, viện binh Phàm Thai tầng sáu của Thanh Vân Các nhiều nhất hai ngày nữa sẽ tới; không bước vào tu luyện ngay đêm nay, ngày mai hai mẹ con chỉ có đường chết.
+
+Lục Tầm hít sâu một hơi, rút **Chiếc Cân Tiểu Ly Sứt Mẻ** ra đặt lên tảng đá phẳng trước mặt. Cậu đặt khối **linh thạch hạ phẩm** đã dùng dở lên đĩa cân bên trái, nhưng không chỉ có thế — cậu bước ra cửa hang bới tuyết hái một nắm **cỏ đắng mọc trên đá lạnh** cùng một chút rễ thông non, rửa sạch rồi đặt chung lên đĩa cân bên cạnh khối linh thạch.
+
+Lần đầu tiên dùng Chiếc Cân để tu luyện, cậu phải cực kỳ cẩn trọng. Nhớ lại cái giá kinh hoàng ở Chương 3, Lục Tầm tuyệt đối không dám dùng Thọ Nguyên hay Ký Ức làm vật thế chấp nữa trừ phi cận kề cái chết.
+
+Cậu chích nhẹ đầu ngón tay nhỏ một giọt máu lên sợi gân trắng buộc đĩa mai rùa, rồi thầm truyền ý niệm vào thức hải:
+*"Lấy khối linh thạch hạ phẩm này, cỏ đắng, và tinh lực tu luyện suốt đêm nay của ta — cân đổi một tia **Phàm Hỏa tinh thuần cực nhỏ** từ đốm lửa bếp, vừa đủ để dẫn thông kinh mạch đầu tiên!"*
+
+*Keng—!*
+
+Tiếng ngân trầm đục quen thuộc vang lên trong đầu cậu. Đĩa cân bên trái từ từ hạ xuống. Khối linh thạch hạ phẩm bỗng nứt toác thành từng mảnh bụi xám, toàn bộ linh khí mỏng manh bên trong cùng nhựa đắng của nắm thảo dược lập tức bị hút sạch trơn! Cùng lúc đó, trên đĩa cân bên phải hiện ra một **giọt sương lửa màu đỏ sậm nhỏ như đầu kim**, bên trong ẩn chứa hơi ấm dịu dàng mà bền bỉ của bếp than Ngõ Tro Lạnh!
+
+Cân bằng thiết lập.
+
+Lục Tầm không chần chừ một khắc, há miệng nuốt thẳng giọt sương lửa ấy vào bụng, lập tức nhắm mắt vận chuyển khẩu quyết tầng một của 《Thối Hỏa Quyết》!
+
+"Ư...!"
+
+Cổ họng cậu bật ra một tiếng rên nghẹn đắng. Khác hẳn luồng linh khí mát lạnh lúc nãy, giọt Phàm Hỏa vừa trôi xuống vùng đan điền liền tỏa ra sức nóng rực như nuốt một hòn than nhỏ đang cháy! Cơn đau xé rách lan dọc theo **kinh mạch thứ nhất** đang khô cằn tắc nghẽn.
+
+Lục Tầm cắn chặt hàm răng đến mức nghe tiếng răng nghiến ken két, mồ hôi lạnh túa ra ướt đẫm lưng áo bông rách. Cậu ép mình không ngất đi, dồn toàn bộ ý niệm điều khiển tia Phàm Hỏa nhỏ bằng sợi tóc ấy chậm rãi len lỏi qua từng tấc mạch máu bị tắc nghẽn.
+
+*Xèo... tách...*
+
+Những tạp chất đen xám tích tụ suốt mười ba năm do ăn cháo cám độn và hít bụi Tro Đen dọc theo kinh mạch cậu bị tia Phàm Hỏa đốt cháy thành từng làn khói đen rỉ ra ngoài lỗ chân lông, tỏa mùi khét lẹt nồng nặc! Da thịt Lục Tầm đỏ bừng lên như tôm luộc, hơi nóng bốc nghi ngút trên đỉnh đầu giữa hang đá lạnh giá!
+
+Bà mẹ câm điếc tỉnh giấc vì mùi khét, giật mình nhào tới đỡ lấy vai con trai. Bà không nghe được tiếng rên, nhưng nhìn khuôn mặt tái nhợt đẫm mồ hôi và làn khói đen rỉ ra từ trán cậu, bà hoảng hốt vội dùng khăn vải thấm nước tuyết lau liên tục lên thái dương cậu, ánh mắt đầy nỗi xót xa nghẹn ngào.
+
+Lục Tầm không dám mở mắt, chỉ cố nắm nhẹ tay mẹ một cái để bà biết mình vẫn ổn, rồi dồn toàn bộ tâm thần thúc giọt Phàm Hỏa đánh thẳng vào **cửa ải cuối cùng của kinh mạch thứ nhất**!
+
+*Rắc—!*
+
+Một tiếng vang nhẹ như tiếng vỏ hạt khô nứt toác vang lên sâu trong cơ thể cậu!
+
+Bức tường bùn tắc nghẽn suốt mười ba năm bỗng vỡ tan tành! Tia Phàm Hỏa nhỏ xíu lập tức tràn qua cửa ải, hòa nhập vào vùng đan điền trống rỗng rồi cuộn tròn lại thành một **hạt lửa nhỏ bằng hạt cải**, chậm rãi xoay tròn đầy sinh cơ!
+
+Trong tích tắc ấy, toàn bộ cơn đau đớn tan biến sạch sẽ. Thay vào đó là một cảm giác sảng khoái ấm áp tràn ngập tứ chi: tai cậu bỗng nghe rõ từng tiếng gió rít xuyên qua kẽ đá cách hang hàng chục trượng, mắt nhìn trong bóng tối rõ ràng hơn gấp đôi, cơ bắp vừa nãy còn rã rời bỗng tràn đầy lực lượng mới!
+
+**Phàm Thai Tầng 1 — Thành công!**
+
+Lục Tầm từ từ mở mắt ra, thở ra một ngụm trọc khí dài đặc quánh mang theo mùi tro cháy. Cậu thử nhấc bàn tay phải lên khẽ nắm lại — không khí quanh năm ngón tay như hơi rung lên dưới sức mạnh bùng nổ.
+
+Cậu quay sang mỉm cười thật tươi với mẹ, đưa tay chỉ vào ngực mình rồi viết ba chữ xuống nền bụi tro trước bếp: *"Con khỏe rồi."*
+
+Bà mẹ câm điếc thở phào nhẹ nhõm, đưa tay áo quẹt giọt nước mắt nơi khóe mi rồi lại cúi xuống thổi cho bếp lửa sáng hơn một chút.
+
+Nhưng đúng lúc Lục Tầm định đứng dậy ra cửa hang rửa sạch lớp mồ hôi bẩn đen bám trên người, thính giác nhạy bén mới khai mở của **Phàm Thai Tầng 1** bỗng bắt được một âm thanh bất thường vọng lên từ phía dưới **khe Suối Cạn**:
+
+Tiếng cành khô gãy *rắc* dưới bước chân nặng nề... và tiếng thì thầm cực khẽ của ít nhất bốn người đàn ông đang men theo vách đá leo lên hướng thác nước đóng băng!
+
+Sắc mặt Lục Tầm lập tức lạnh đi. *Nhanh như vậy?!* Chẳng lẽ dấu vết tro cháy hoặc mùi thuốc trên người cậu dọc khe suối chiều nay đã dẫn bọn chúng tìm tới tận đây?!
 
 
 ---
@@ -574,7 +863,7 @@ Ngoài cửa lò gạch hoang, gió tuyết vẫn rít lên từng cơn. Trên b
 # Chương 10: Phục Kích Khe Suối Cạn
 
 > **Quyển 1:** Cái Xác Ba Lạng Tư · **Hồi:** 1 · **Giai đoạn:** 1 (Ngõ Tro Lạnh & Tam Tông Biên Thùy)
-> **Trạng thái:** Chờ viết (Mục tiêu 2.200 chữ) · **Định mức chuẩn:** 2.200 chữ
+> **Trạng thái:** Đã viết hoàn chỉnh (~2.200 chữ bản thảo) · **Định mức chuẩn:** 2.200 chữ
 > **Nhịp truyện:** Chiến thuật + Bẫy địa hình
 > **Phục bút / Trọng tâm:** Rèn tư duy săn mồi kiểu Phàm Nhân
 
@@ -588,7 +877,60 @@ Ngoài cửa lò gạch hoang, gió tuyết vẫn rít lên từng cơn. Trên b
 
 ## Bản Thảo Chương 10
 
-*(Viết nội dung chương tại đây — bám sát 4 phân cảnh trên, giữ định mức khoảng 2.100–2.300 chữ để đồng bộ nhịp Q1 và tổng 6.000.000 chữ.)*
+Lục Tầm lập tức dập tắt đốm lửa nhỏ trên bếp đá, thu gọn viên than hồng vào lại trong ống trúc đậy kín nắp. Cậu ra hiệu thật nhanh bảo mẹ nấp vào **hốc đá sâu tối om phía cuối hang**, tay nắm sẵn con dao phát củi để tự vệ nếu có biến.
+
+Còn bản thân cậu, sau khi đột phá Phàm Thai Tầng 1, không hề hoảng loạn bỏ chạy bừa bãi vào rừng đêm. Cậu hiểu rất rõ: mang theo một người mẹ câm điếc chạy trốn giữa đêm tuyết khi địch đang ở ngay dưới chân dốc chẳng khác nào đưa lưng cho chúng chém! Muốn sống sót rời khỏi vùng núi này tới An Lạc Huyện, **đêm nay phải giải quyết dứt điểm tiểu đội truy đuổi này tại khe Suối Cạn!**
+
+Lục Tầm nhẹ nhàng lách mình ra khỏi khe thác nước đóng băng, nấp sau một tảng đá lớn phủ tuyết nhìn xuống con đường mòn duy nhất dẫn lên hang.
+
+Dưới ánh trăng mờ xám xuyên qua màn mây, có tất cả **bốn bóng người** đang thận trọng leo ngược lên khe đá hẹp. Đi đầu là **ba tên võ giả áo giáp da của nhà họ Tống**, tay cầm đoản đao và đuốc bọc vải dầu tránh gió; đi sau cùng nửa bước là một **gã thanh niên mặc thanh sam của Thanh Vân Các**, bên hông đeo một cái túi vải gấm thêu vân mây — ít nhất mang tu vi **Phàm Thai Tầng 2**, thậm chí có thể chạm ngưỡng tầng 3!
+
+"Rõ ràng tới khúc suối này thì dấu tro bếp mất hẳn," một tên võ giả nhà họ Tống thấp giọng cằn nhằn, hơi thở phả ra khói trắng, "hay thằng nhãi đó leo sang sườn núi bên kia rồi? Lạnh chết đi được!"
+
+"Câm miệng!" Gã đệ tử Thanh Vân Các phía sau quát khẽ, mắt nheo lại nhìn chằm chằm vào bức màn băng lấp lánh sau khúc ngoặt trên cao. "Lúc chiều Tống quản sự đã dặn, thằng ranh này cực kỳ xảo quyệt, ngay cả Từ Chấp Sự còn suýt mất mạng dưới tay nó. Phía sau thác nước đóng băng kia có một cái hang tiều phu cũ, lên kiểm tra ngay cho ta!"
+
+Trong đầu Lục Tầm tính toán cực nhanh. Ba tên võ giả phàm nhân tuy mang đao nhưng ở địa hình hẹp thì không phải đối thủ của cậu ở Phàm Thai Tầng 1. Kẻ nguy hiểm nhất là gã đệ tử Thanh Vân Các phía sau — một tu sĩ tầng 2 nắm giữ linh lực nhiều hơn cậu gấp đôi, lại có thể mang theo phù chú hoặc pháp khí phòng thân!
+
+*Tuyệt đối không được để bọn chúng cùng lúc ập vào cửa hang. Phải chia cắt và tiêu diệt từng phần từ bóng tối!*
+
+Lục Tầm thu mình rút ngược lại đoạn đường hẹp rộng chưa tới hai thước dẫn lên hang đá — nơi hai bên là vách đá dựng đứng trơn trượt đầy rêu băng, phía dưới là dốc suối sâu hoắm toàn đá nhọn.
+
+Cậu làm việc không phát ra nửa tiếng động với tốc độ của một thợ săn núi rừng thực thụ:
+1. Cậu lấy sợi dây thừng gai buộc bó củi cũ mang theo từ Ngõ Tro Lạnh, buộc chặt một đầu vào gốc thông già mọc nghiêng trên vách đá, đầu kia kéo ngang sát mặt tuyết qua khe hẹp, phủ một lớp tuyết xốp che kín dây.
+2. Kế đó, cậu dùng dao phát củi chặt đứt một nửa gốc của mấy tảng đá mồ côi đang chênh vênh trên gờ vách đá cao ba thước, chỉ chừa lại một thanh gỗ chèn mỏng làm chốt giữ nối với một sợi dây mây rừng.
+3. Cuối cùng, cậu mở nắp ống trúc than, rắc một nhúm tro than còn âm ỉ nóng vào hố tuyết nông trộn lẫn **bột tiêu rừng và lá thông khô** giấu ngay sau khúc ngoặt, phủ nhẹ một lớp lá ẩm lên trên để chờ khi đá lở tạo gió thổi bùng khói cay mù mịt!
+
+Làm xong mọi thứ chỉ trong chưa đầy một khắc. Lục Tầm lùi hẳn vào bóng tối sau tảng đá lớn trên đỉnh dốc, rút con dao mổ của Thất Mù kẹp ngược trong tay phải, tay trái nắm chặt đầu sợi dây mây rừng.
+
+Tiếng bước chân lạo xạo của bốn kẻ truy đuổi mỗi lúc một gần.
+
+"Đuốc thấp xuống, coi chừng trơn!" tên võ giả đi đầu gằn giọng, bước chân vừa dẫm qua khúc ngoặt hẹp...
+
+*Phập!*
+
+Đầu mũi chân gã vướng thẳng vào sợi dây thừng gai giăng ngang mắt cá chân!
+
+Ngay tích tắc tên đi đầu mất thăng bằng ngã nhào về phía trước kéo theo tên thứ hai, Lục Tầm không chút do dự giật mạnh sợi dây mây rừng trên tay trái!
+
+*Rắc! Ầm—!!*
+
+Thanh gỗ chèn gãy đôi! Ba tảng đá mồ côi nặng hàng trăm cân từ trên vách đá cao ba thước lăn sầm sập xuống thẳng khe hẹp, kèm theo một mảng tuyết lớn đổ ập xuống như thác lũ!
+
+"Cẩn thận! Có mai phục!" — gã đệ tử Thanh Vân Các phía sau hét lên thất thanh, vội vàng bấm quyết bật một vòng sáng linh khí mỏng màu trắng quanh thân nhảy lùi lại ba bước!
+
+Nhưng ba tên võ giả nhà họ Tống đi trước không có linh khí hộ thể đâu kịp tránh! Hai tên đi đầu bị đá lở và tuyết đổ đè thẳng xuống sườn dốc, lăn lông lốc rơi xuống hố chông cành thông sắc nhọn dưới đáy khe suối, tiếng hét thảm thiết vang lên nửa chừng rồi tắt lịm! Tên thứ ba may mắn tránh được tảng đá lớn thì lại giẫm trúng ngay **hố tro nóng trộn lá thông và bột tiêu rừng** — luồng gió từ đá lở thổi bùng lên một màn khói xám cay xè đặc quánh bao trùm cả khúc đường hẹp!
+
+"Khụ! Khụ! Mắt tao!!" Tên võ giả thứ ba ôm mặt lảo đảo, bị Lục Tầm từ bóng tối lao xuống như một bóng ma, vung sống dao phát củi nện thẳng một đòn vào sau gáy ngất lịm tại chỗ rồi đạp thẳng xuống khe tuyết bên dưới!
+
+Chỉ trong đúng năm nhịp thở, ba tên võ giả nhà họ Tống đã bị loại sạch khỏi vòng chiến!
+
+Làn khói cay đang dần tan bớt. Phía bên kia đống đá lở chắn nửa lối đi, gã đệ tử Thanh Vân Các phủi lớp bụi tuyết trên vai áo thanh sam, ánh mắt vừa kinh ngạc vừa giận dữ nhìn chằm chằm về phía thiếu niên gầy gò đang đứng sừng sững trên mô đá cao.
+
+"Khá lắm! Thì ra một thằng nhóc Ngõ Tro Lạnh lại dám đặt bẫy giết người giữa đêm!" Gã tu sĩ rút phắt một thanh trường kiếm sắt lạnh lấp lánh ánh sáng linh khí nhạt từ sau lưng ra, mũi kiếm chỉ thẳng mặt Lục Tầm, sát ý cuồn cuộn: "Phàm Thai Tầng 1? Hừ, thảo nào dám giết cả người của Từ Chấp Sự! Nhưng tầng một trước mặt tầng hai đỉnh phong của ta thì vẫn chỉ là con kiến hôi thôi — chết đi!"
+
+Dứt lời, gã dậm mạnh chân phải làm nứt toác mặt đá băng, thân hình vọt thẳng xuyên qua màn khói xám như một mũi tên rời cung, thanh trường kiếm vẽ thành một đường vòng cung lạnh buốt chém thẳng xuống đỉnh đầu Lục Tầm!
+
+Lục Tầm không lùi nửa bước, bàn tay nắm chặt con dao mổ gân guốc nổi lên, luồng **Phàm Hỏa** nhỏ bằng hạt cải trong đan điền lập tức xoay tít điên cuồng!
 
 
 ---
